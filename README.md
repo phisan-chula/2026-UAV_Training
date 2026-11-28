@@ -43,3 +43,10 @@ can be applied simultaneously in GNSS-assisted Bundle Block Adjustment.
 > [!NOTE]
 > The assigned positional accuracies determine the relative weights 
 > of the exposure station observations in the adjustment.
+
+### 4. Remarks
+In standard WebODM/OpenDroneMap (ODM), gcp_list.txt does not provide
+documented fields for assigning individual GCP positional accuracy 
+or observation weights, unlike geo.txt, which supports horizontal 
+and vertical accuracy.
+
